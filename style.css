@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    display: grid;
+    place-content: center;
+    height: 100vh;
+    background-color: lightseagreen;
+}
+
+main {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1); /* Transparência */
+    backdrop-filter: blur(10px); /* Desfoque do fundo */
+    -webkit-backdrop-filter: blur(10px); /* Safari */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Borda sutil */
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.texto h1 {
+    color: white;
+} 
+
+.sorteio input {
+    margin-top: 40px;
+    border-radius: 8px;
+    padding: 2px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background-color: rgba(255, 255, 255, 0.1);
+    outline: none;
+    padding-left: 14px;
+}
+
+.sorteio p {
+    margin-top: 12px;
+    color: white;
+}
+
+span {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.botao {
+    margin-top: 12px;
+}
+
+.botao button {
+    background: rgba(255, 255, 255, 0.1); /* Transparência */
+    backdrop-filter: blur(10px); /* Desfoque do fundo */
+    -webkit-backdrop-filter: blur(10px); /* Safari */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Borda sutil */
+    border-radius: 8px;
+    padding: 8px 60px;
+    color: white;
+    cursor: pointer;
+}
+
+.botao button:hover {
+    opacity: 0.8;
+}
+
+@media  screen and (max-width: 418px) {
+    main {
+        padding: 20px;
+    }
+}
+
+@media  screen and (max-width: 400px) {
+    main {
+        padding: 12px;
+    }
+
+    .sorteio input {
+        padding-left: 1px;
+        margin-left: 6px;
+    }
+}
